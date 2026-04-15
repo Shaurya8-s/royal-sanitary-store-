@@ -8,7 +8,7 @@ app.use(cors());
 
 // ✅ Supabase connection
 const pool = new Pool({
-  connectionString: "postgresql://postgres:Shaurya%404401@db.mccutbuumxmrjjnzrtnw.supabase.co:5432/postgres",
+connectionString: process.env.DATABASE_URL,
   ssl: { rejectUnauthorized: false }
 });
 
